@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vintage Pocket Stopwatch</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="stopwatch.css">
+</head>
+<body>
+
+  <div class="watch-wrapper">
+
+    <!-- Pocket ring -->
+    <div class="watch-head"></div>
+
+    <!-- Circular Watch -->
+    <div class="stopwatch-container">
+      <h1>Stopwatch</h1>
+
+      <div class="mode">
+        <button onclick="showClock()">Current Time</button>
+        <button onclick="showStopwatch()">Stopwatch</button>
+      </div>
+
+      <div class="display" id="display">00:00:00</div>
+
+      <div class="buttons" id="controls">
+        <button onclick="startStopwatch()">Start</button>
+        <button onclick="pauseStopwatch()">Pause</button>
+        <button onclick="resetStopwatch()">Reset</button>
+        <button onclick="lapTime()">Lap</button>
+      </div>
+    </div>
+
+    <!-- ⬇️ LAP BOX BELOW THE CIRCLE -->
+    <div class="laps">
+      <h2>Lap Record</h2>
+      <ul id="lapsList"></ul>
+    </div>
+
+  </div>
+
+  <script src="stopwatch.js"></script>
+</body>
+</html>

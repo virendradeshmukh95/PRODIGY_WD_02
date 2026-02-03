@@ -1,0 +1,92 @@
+/* BODY */
+body {
+  height: 100vh;
+  background: radial-gradient(circle, #e6b86a, #6b3e1e);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* WATCH WRAPPER */
+.watch-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* POCKET RING */
+.watch-head {
+  width: 40px;
+  height: 40px;
+  border: 6px solid #7a4a24;
+  border-radius: 50%;
+  background: linear-gradient(#c9a86a, #8b6b4a);
+  margin-bottom: -15px;
+}
+
+/* CIRCULAR WATCH */
+.stopwatch-container {
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, #fff3d4, #c9a86a);
+  border: 10px solid #6b3e1e;
+  border-radius: 50%;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow:
+    inset 0 0 30px rgba(0,0,0,0.5),
+    0 25px 60px rgba(0,0,0,0.7);
+}
+
+/* DISPLAY */
+.display {
+  font-size: 40px;
+  background: #fffaf0;
+  border: 5px inset #8b6b4a;
+  padding: 18px;
+  margin: 15px auto;
+  width: 80%;
+  letter-spacing: 3px;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+
+/* LAP BOX BELOW */
+.laps {
+  width: 420px;
+  margin-top: 25px;
+  background: #f2e1c1;
+  border: 4px solid #7a4a24;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.laps h2 {
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #3b210f;
+}
+
+.laps ul {
+  list-style: none;
+  max-height: 120px;
+  overflow-y: auto;
+  font-size: 14px;
+  color: #2b1d0f;
+}
+
+/* SCROLLBAR */
+.laps ul::-webkit-scrollbar {
+  width: 6px;
+}
+
+.laps ul::-webkit-scrollbar-thumb {
+  background: #7a4a24;
+}
